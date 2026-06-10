@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Gaming Hub</title>
+
+    <style>
+        body{
+            margin:0;
+            font-family:Arial;
+            background:white;
+            color:#111;
+            text-align:center;
+        }
+
+        h1{
+            color:#1b5e20;
+        }
+
+        .nav{
+            margin-top:10px;
+        }
+
+        /* ✅ MODERN NAV BUTTONS */
+        .nav button{
+            margin:6px;
+            padding:10px 22px;
+            border:none;
+            border-radius:20px;
+            background:#43a047;
+            color:white;
+            cursor:pointer;
+            font-size:14px;
+            font-weight:500;
+            transition:0.2s ease;
+            box-shadow:0 1px 3px rgba(0,0,0,0.12);
+        }
+
+        .nav button:hover{
+            background:#388e3c;
+            transform:translateY(-1px);
+            box-shadow:0 3px 6px rgba(0,0,0,0.15);
+        }
+
+        .nav button:active{
+            transform:scale(0.98);
+        }
+
+        /* ❌ REMOVED DARK BOX */
+        .box{
+            margin:20px auto;
+            padding:0;
+            width:75%;
+            background:transparent;
+            border-radius:0;
+            box-shadow:none;
+        }
+
+        input{
+            padding:10px;
+            margin:8px;
+            width:80%;
+            border:1px solid #ccc;
+            border-radius:6px;
+            outline:none;
+        }
+
+        button{
+            margin-top:10px;
+            padding:10px 22px;
+            border:none;
+            border-radius:20px;
+            background:#43a047;
+            color:white;
+            cursor:pointer;
+            font-size:14px;
+            transition:0.2s ease;
+        }
+
+        button:hover{
+            background:#388e3c;
+            transform:translateY(-1px);
+        }
+
+        button:active{
+            transform:scale(0.98);
+        }
+
+        input[type="radio"],
+        input[type="checkbox"]{
+            width:auto;
+            margin:10px 5px;
+        }
+
+        h3{
+            color:#2e7d32;
+        }
+    </style>
+</head>
+
+<body>
+
+<h1>Gaming Hub</h1>
+
+<div class="nav">
+    <button onclick="location.href='index.html'">Home</button>
+    <button onclick="location.href='games_list.html'">Games</button>
+    <button onclick="location.href='media.html'">Media</button>
+    <button onclick="location.href='player_login.html'">Login</button>
+    <button onclick="location.href='player_profile.html'">Profile</button>
+    <button onclick="location.href='contact.html'">Contact Us</button>
+</div>
+
+<hr>
+
+<div class="box">
+
+<h2>Profile</h2>
+
+<input type="text" placeholder="Name"><br>
+
+<input type="radio" name="g"> PC
+<input type="radio" name="g"> Mobile<br><br>
+
+<input type="checkbox"> PUBG
+<input type="checkbox"> COD<br>
+
+<p>Select your avatar</p>
+<input type="file"><br>
+
+<button>Save Profile</button>
+
+<hr>
+
+<h3>Change Password</h3>
+
+<input type="password" placeholder="Old Password"><br>
+<input type="password" placeholder="New Password"><br>
+<input type="password" placeholder="Confirm Password"><br>
+
+<button>Update Password</button>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Gaming Hub</title>
+
+    <style>
+        body{
+            margin:0;
+            font-family:Arial;
+            background:white;
+            color:#111;
+            text-align:center;
+        }
+
+        h1{
+            color:#1b5e20;
+        }
+
+        .nav{
+            margin-top:10px;
+        }
+
+        .nav button{
+            margin:6px;
+            padding:10px 22px;
+            border:none;
+            border-radius:20px;
+            background:#43a047;
+            color:white;
+            cursor:pointer;
+            font-size:14px;
+            font-weight:500;
+            transition:0.2s ease;
+            box-shadow:0 1px 3px rgba(0,0,0,0.12);
+        }
+
+        .nav button:hover{
+            background:#388e3c;
+            transform:translateY(-1px);
+            box-shadow:0 3px 6px rgba(0,0,0,0.15);
+        }
+
+        .nav button:active{
+            transform:scale(0.98);
+        }
+
+        /* ❌ REMOVED BOX BACKGROUND COMPLETELY */
+        .box{
+            margin:20px auto;
+            padding:0;
+            width:75%;
+            background:transparent;
+            border-radius:0;
+            box-shadow:none;
+            text-align:center;
+        }
+
+        ul{
+            text-align:left;
+            display:inline-block;
+            padding:10px 20px;
+        }
+
+        h3{
+            color:#2e7d32;
+        }
+    </style>
+</head>
+
+<body>
+
+<h1>Gaming Hub</h1>
+
+<div class="nav">
+    <button onclick="location.href='index.html'">Home</button>
+    <button onclick="location.href='games_list.html'">Games</button>
+    <button onclick="location.href='media.html'">Media</button>
+    <button onclick="location.href='player_login.html'">Login</button>
+    <button onclick="location.href='player_profile.html'">Profile</button>
+    <button onclick="location.href='contact.html'">Contact Us</button>
+</div>
+
+<hr>
+
+<div class="box">
+
+<h2>Games List</h2>
+
+<h3>Action Games</h3>
+<ul>
+<li>PUBG</li><li>COD</li><li>Free Fire</li><li>Fortnite</li>
+<li>Valorant</li><li>Apex Legends</li><li>CS GO</li>
+<li>GTA V</li><li>Battlefield</li><li>Far Cry</li>
+</ul>
+
+<h3>Racing Games</h3>
+<ul>
+<li>Asphalt 9</li><li>NFS Heat</li><li>Forza Horizon</li>
+<li>F1 23</li><li>Real Racing</li><li>Project Cars</li>
+<li>Dirt Rally</li><li>Burnout</li><li>Trackmania</li>
+<li>CarX Drift</li>
+</ul>
+
+<h3>Adventure Games</h3>
+<ul>
+<li>Minecraft</li><li>Roblox</li><li>Terraria</li>
+<li>God of War</li><li>Witcher 3</li><li>Skyrim</li>
+<li>Red Dead Redemption</li><li>Horizon Zero Dawn</li>
+<li>Uncharted</li><li>Elden Ring</li>
+</ul>
+
+</div>
+
+</body>
+</html>
